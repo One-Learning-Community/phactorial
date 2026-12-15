@@ -1,7 +1,7 @@
 {
     "name": "phactorial/commonmark",
     "description": "GitHub's math syntax for league/commonmark, typeset on the server as SVG or MathML with Phactorial.",
-    "type": "library",
+    "type": "commonmark-extension",
     "license": "MIT",
     "homepage": "https://github.com/One-Learning-Community/phactorial",
     "support": {
@@ -27,7 +27,7 @@
         "php": "^8.4",
         "league/commonmark": "^2.6",
         "nette/schema": "^1.2",
-        "phactorial/phactorial": "^0.21"
+        "phactorial/phactorial": "^1.0"
     },
     "require-dev": {
         "phpstan/phpstan": "^2.3",
@@ -40,7 +40,7 @@
             "options": {
                 "symlink": true,
                 "versions": {
-                    "phactorial/phactorial": "0.21.x-dev"
+                    "phactorial/phactorial": "1.0.x-dev"
                 }
             }
         }
@@ -66,7 +66,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.21.x-dev"
+            "dev-main": "1.0.x-dev"
         }
     }
 }

@@ -1,6 +1,6 @@
 # Stability
 
-Both packages follow [Semantic Versioning](https://semver.org/). From 1.0, a minor release adds and a major release breaks. This page lists what each kind of release covers. Before 1.0, any release may break; the [changelog](https://github.com/One-Learning-Community/phactorial/blob/main/CHANGELOG.md) says where.
+Both packages follow [Semantic Versioning](https://semver.org/). From 1.0, a minor release adds and a major release breaks. This page lists what each kind of release covers. Releases before 1.0 could break, and the [changelog](https://github.com/One-Learning-Community/phactorial/blob/main/CHANGELOG.md) says where they did.
 
 The public API is every class, method, property and constant that is not marked `@internal`. Each package keeps a manifest of it in `tests/Api/api.txt`, and a test fails when the code and the manifest disagree. A change to a manifest line is a change to the API.
 

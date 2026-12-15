@@ -5,6 +5,15 @@ and the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-15
+
+The first stable release of both packages. The public API is fixed at what 0.21.0 shipped, and the [stability page](https://one-learning-community.github.io/phactorial/stability.html) says what minor and major releases may change from here.
+
+### Changed
+
+- `phactorial/commonmark` has the Composer type `commonmark-extension`, so it is listed with the other league/commonmark extensions on Packagist.
+- `phactorial/commonmark` requires `phactorial/phactorial` `^1.0`.
+
 ## [0.21.0] - 2026-11-19
 
 ### Added
