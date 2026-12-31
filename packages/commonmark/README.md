@@ -7,7 +7,7 @@
 
 ## phactorial/commonmark
 
-[![phactorial/commonmark](https://img.shields.io/packagist/v/phactorial/commonmark?label=phactorial/commonmark)](https://packagist.org/packages/phactorial/commonmark) [![commonmark](https://github.com/One-Learning-Community/phactorial/actions/workflows/commonmark.yml/badge.svg?branch=main)](https://github.com/One-Learning-Community/phactorial/actions/workflows/commonmark.yml)
+[![phactorial/commonmark](https://img.shields.io/packagist/v/phactorial/commonmark?label=phactorial/commonmark)](https://packagist.org/packages/phactorial/commonmark) [![PHP 8.4, 8.5, 8.6](https://img.shields.io/badge/php-8.4%20%7C%208.5%20%7C%208.6-777bb4)](https://github.com/One-Learning-Community/phactorial/blob/main/.github/workflows/commonmark.yml) [![commonmark](https://github.com/One-Learning-Community/phactorial/actions/workflows/commonmark.yml/badge.svg?branch=main)](https://github.com/One-Learning-Community/phactorial/actions/workflows/commonmark.yml)
 
 GitHub's math syntax for [league/commonmark](https://commonmark.thephpleague.com/), typeset on the server as SVG or
 MathML with [Phactorial](https://github.com/One-Learning-Community/phactorial). The page needs no JavaScript and no
