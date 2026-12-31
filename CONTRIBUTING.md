@@ -38,7 +38,7 @@ vendor/bin/phpstan analyse --memory-limit=1G
 
 Each package keeps a manifest of its public API in `tests/Api/api.txt`: one sorted line per public class, method, property, constant and enum case, with types. `ApiManifestTest` fails when the code and the manifest disagree. After an intended change, regenerate it with `UPDATE_API=1 vendor/bin/phpunit --filter ApiManifestTest` and commit the file with the change. A diff in `api.txt` is a public API change and needs a line in the CHANGELOG.
 
-If Xdebug is loaded, prefix with `php -d xdebug.mode=off` for speed. CI runs the same commands on PHP 8.4 and 8.5
+If Xdebug is loaded, prefix with `php -d xdebug.mode=off` for speed. CI runs the same commands on PHP 8.4, 8.5 and 8.6
 (`.github/workflows`).
 
 The core package's fuzz tests take about ten seconds and are left out of the default run; CI runs them on PHP 8.4.
